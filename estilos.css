@@ -1,0 +1,81 @@
+
+.home {
+    background-image: url(./assets/back.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+:root {
+    --primary-color: #8B4513;
+    --secondary-color: #D2691E;
+    --accent-color: #F4A460;
+}
+        
+.navbar-brand img {
+    height: 50px;
+}
+        
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+    url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 150px 0;
+    height: 80vh;
+}
+        
+.section-title {
+    position: relative;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+        
+.section-title:after {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+        
+.carousel-item {
+    padding: 2rem;
+    text-align: center;
+}
+        
+.testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1rem;
+    border: 3px solid var(--primary-color);
+}
+        
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+        
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+        
+footer {
+    background-color: #343a40;
+    color: white;
+}
+        
+.contact-info i {
+    color: var(--accent-color);
+     margin-right: 10px;
+}
